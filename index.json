@@ -1,6 +1,6 @@
 {
   "index_version": "1.0",
-  "updated_at": "12/06/2026",
+  "updated_at": "12/13/2026",
   "packages": {
     "hello": {
       "package_name": "hello",
@@ -12,7 +12,7 @@
       "asset_name": "hello-2.12.1-x86_64.kpk.tar.zst",
       "download_origin": "built-from-source",
       "download_url": "https://github.com/reservoir-team/kpk-packages/releases/download/hello-2.12.1/hello-2.12.1-x86_64.kpk.tar.zst",
-      "sha256": "f958a9b17e45f3c88b7f847c36a7280af940f2f2f840a3b87f84e6beeff79729",
+      "sha256": "e1754e3d3091e29dcaa78c5455840e5bea1a786f5d1266eac05e6802302f9e86",
       "size_mb": 1,
       "dependencies": [],
       "install_path": null
